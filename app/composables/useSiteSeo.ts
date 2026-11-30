@@ -22,6 +22,10 @@ export function useSiteSeo() {
       title: 'Latihan Huruf Jepang & Korea · KanaLearn',
       description: 'Uji bacaan Hiragana, Katakana, dan Hangul dengan latihan ketik atau pilihan ganda. Pilih mode Santai, Time Attack, atau Sprint 60 detik.',
     },
+    '/percakapan': {
+      title: 'Latihan Percakapan Bahasa Jepang · KanaLearn',
+      description: 'Pelajari 600 ungkapan Jepang dengan romaji dan arti Indonesia, berlatih dialog, dan rekam suaramu untuk latihan speaking.',
+    },
     '/arena': { title: 'Arena latihan · KanaLearn', description: 'Sesi latihan membaca huruf dan kata Jepang atau Korea.', private: true },
     '/progres': { title: 'Progres saya · KanaLearn', description: 'Lihat riwayat latihan, akurasi, dan perkembangan belajarmu di browser ini.', private: true },
     '/pengaturan': { title: 'Pengaturan · KanaLearn', description: 'Atur preferensi belajar dan cadangkan progres KanaLearn di browser ini.', private: true },

@@ -2,6 +2,8 @@
 withDefaults(defineProps<{ name: string, size?: number }>(), { size: 20 })
 const paths: Record<string, string> = {
   message: 'M21 11.5a8.5 8.5 0 0 1-8.5 8.5H3l2.4-4.8A8.5 8.5 0 1 1 21 11.5ZM8 9h8m-8 4h5',
+  mic: 'M12 15a3 3 0 0 0 3-3V6a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3Zm-6-3a6 6 0 0 0 12 0m-6 6v3m-3 0h6',
+  volume: 'M11 5 6 9H3v6h3l5 4V5Zm4 4a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12',
   report: 'M14 2H5v20h14V7l-5-5Zm0 0v5h5M8 11h8M8 15h8M8 19h4',
   trophy: 'M8 3h8v7a4 4 0 0 1-8 0V3ZM8 5H4v3a4 4 0 0 0 4 4m8-7h4v3a4 4 0 0 1-4 4m-4 2v6m-4 1h8',
   lock: 'M7 10V7a5 5 0 0 1 10 0v3M5 10h14v11H5V10Zm7 4v3',

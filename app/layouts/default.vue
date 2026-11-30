@@ -7,6 +7,7 @@ const links = [
   { to: '/perjalanan', label: 'Perjalanan Belajar', icon: 'target', color: '#e8590c' },
   { to: '/materi', label: 'Materi', icon: 'book', color: '#1c7ed6' },
   { to: '/latihan', label: 'Latihan', icon: 'play', color: '#2f9e44' },
+  { to: '/percakapan', label: 'Percakapan', icon: 'message', color: '#0b8793' },
   { to: '/typing-race', label: 'Typing Race', icon: 'bolt', color: '#d9a400' },
   { to: '/progres', label: 'Progres', icon: 'chart', color: '#0ca678' },
   { to: '/raport', label: 'Raport', icon: 'report', color: '#7048e8' },
@@ -15,7 +16,7 @@ const links = [
 ]
 onMounted(() => store.init())
 const arena = computed(() => route.path === '/arena')
-const publicContent = computed(() => route.path === '/' || route.path === '/materi' || route.path.startsWith('/materi/'))
+const publicContent = computed(() => ['/', '/materi', '/percakapan'].includes(route.path.replace(/\/$/, '') || '/') || route.path.startsWith('/materi/'))
 </script>
 
 <template>
@@ -54,7 +55,7 @@ const publicContent = computed(() => route.path === '/' || route.path === '/mate
 .sidebar nav a.active { background: color-mix(in srgb, var(--link-c) 18%, transparent); color: var(--link-c); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--link-c) 35%, transparent); }
 .sidebar nav a:focus-visible { outline: 2px solid var(--link-c); outline-offset: 2px; }
 @media (max-width: 680px) {
-  .sidebar nav { grid-template-columns: repeat(var(--nav-count), minmax(60px, 1fr)); overflow-x: auto; padding-bottom: 3px; }
+  .sidebar nav { grid-template-columns: repeat(var(--nav-count), minmax(60px, 1fr)); overflow-x: auto; margin-top: 0; padding-bottom: 3px; }
   .sidebar nav a { font-size: 8px; text-align: center; overflow-wrap: anywhere; }
 }
 </style>
